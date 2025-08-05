@@ -1,0 +1,51 @@
+.font-yekan {
+  font-family: var(--font-yekan);
+}
+.font-yekan-regular {
+  font-family: var(--font-yekan);
+  font-weight: 400;
+}
+.font-yekan-medium {
+  font-family: var(--font-yekan);
+  font-weight: 500;
+}
+.font-yekan-bold {
+  font-family: var(--font-yekan);
+  font-weight: 600;
+}
+.font-yekan-fat {
+  font-family: var(--font-yekan);
+  font-weight: 700;
+}
+.font-yekan-heavy {
+  font-family: var(--font-yekan);
+  font-weight: 900;
+}
+
+.font-vazir {
+  font-family: var(--font-vazir);
+}
+.font-vazir-regular {
+  font-family: var(--font-vazir);
+  font-weight: 400;
+}
+.font-vazir-bold {
+  font-family: var(--font-vazir);
+  font-weight: 900;
+}
+
+.font-estedad {
+  font-family: var(--font-estedad);
+}
+.font-estedad-light {
+  font-family: var(--font-estedad);
+  font-weight: 400;
+}
+.font-estedad-medium {
+  font-family: var(--font-estedad);
+  font-weight: 600;
+}
+.font-estedad-black {
+  font-family: var(--font-estedad);
+  font-weight: 900;
+}
